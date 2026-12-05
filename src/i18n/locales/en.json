@@ -58,7 +58,17 @@
   "users": {
     "eyebrow": "Directory",
     "title": "Users",
-    "description": "The people behind the posts: names, contact and the company they write for."
+    "description": "The people behind the posts: names, contact and the company they write for.",
+    "company": "Company",
+    "viewPosts": "View posts",
+    "searchLabel": "Search members",
+    "searchPlaceholder": "Search by name, email or company",
+    "count_one": "{{count}} member",
+    "count_other": "{{count}} members",
+    "emptyTitle": "No members found",
+    "emptyBody": "Nothing matches “{{query}}”. Try another name, email or company.",
+    "clearSearch": "Clear search",
+    "loading": "Loading members…"
   },
   "userDetail": {
     "eyebrow": "Profile",
