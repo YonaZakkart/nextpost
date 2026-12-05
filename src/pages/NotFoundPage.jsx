@@ -1,8 +1,10 @@
 import { Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
+import { useDocumentTitle } from '../hooks/useDocumentTitle.js'
 
 export default function NotFoundPage() {
   const { t } = useTranslation()
+  useDocumentTitle(t('meta.notFound'))
 
   return (
     <div className="shell py-24 text-center">

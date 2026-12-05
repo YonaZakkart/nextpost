@@ -4,6 +4,7 @@ import PostCard from '../components/posts/PostCard.jsx'
 import PostsSkeleton from '../components/posts/PostsSkeleton.jsx'
 import EmptyState from '../components/ui/EmptyState.jsx'
 import ErrorState from '../components/ui/ErrorState.jsx'
+import { useDocumentTitle } from '../hooks/useDocumentTitle.js'
 import { useUser } from '../hooks/useUser.js'
 import { useUserPosts } from '../hooks/usePosts.js'
 import { getInitials } from '../utils/initials.js'
@@ -13,6 +14,11 @@ export default function UserDetailPage() {
   const { userId } = useParams()
   const user = useUser(userId)
   const posts = useUserPosts(userId)
+  useDocumentTitle(
+    user.data
+      ? t('meta.userName', { name: user.data.name })
+      : t('meta.user'),
+  )
 
   return (
     <div className="shell py-14">
