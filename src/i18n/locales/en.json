@@ -21,7 +21,9 @@
     "errorTitle": "Something went wrong",
     "errorBody": "We could not load this data. Please try again.",
     "retry": "Try again",
-    "backHome": "Back to home"
+    "backHome": "Back to home",
+    "cancel": "Cancel",
+    "dismiss": "Dismiss notification"
   },
   "home": {
     "eyebrow": "Editorial panel · JSONPlaceholder",
@@ -91,7 +93,16 @@
     "description": "Create, edit and remove entries. Changes are kept for the session.",
     "count_one": "{{count}} post",
     "count_other": "{{count}} posts",
-    "postNumber": "Post #{{id}}"
+    "postNumber": "Post #{{id}}",
+    "delete": "Delete",
+    "confirmDelete": "Delete this post?",
+    "confirm": "Delete",
+    "deleting": "Deleting…",
+    "deleted": "Post deleted.",
+    "deleteError": "We could not delete this post. Please try again.",
+    "emptyTitle": "No posts available",
+    "emptyBody": "There are no posts to show right now.",
+    "loading": "Loading posts…"
   },
   "notFound": {
     "eyebrow": "Error 404",

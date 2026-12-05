@@ -62,4 +62,8 @@
   .btn-ghost {
     @apply border border-line text-fg hover:border-accent/40 hover:text-accent;
   }
+
+  .btn-danger {
+    @apply bg-danger text-ink hover:bg-danger/90;
+  }
 }

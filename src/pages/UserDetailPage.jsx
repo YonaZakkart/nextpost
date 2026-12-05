@@ -1,6 +1,7 @@
 import { Link, useParams } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import PostCard from '../components/posts/PostCard.jsx'
+import PostsSkeleton from '../components/posts/PostsSkeleton.jsx'
 import EmptyState from '../components/ui/EmptyState.jsx'
 import ErrorState from '../components/ui/ErrorState.jsx'
 import { useUser } from '../hooks/useUser.js'
@@ -93,7 +94,9 @@ export default function UserDetailPage() {
               )}
             </div>
 
-            {posts.isLoading && <PostsSkeleton />}
+            {posts.isLoading && (
+              <PostsSkeleton count={3} labelKey="userDetail.postsLoading" />
+            )}
 
             {posts.isError && <ErrorState onRetry={posts.retry} />}
 
@@ -141,27 +144,6 @@ function ProfileSkeleton() {
           <div className="h-4 w-48 max-w-full animate-pulse rounded bg-surface-2" />
         </div>
       </div>
-    </div>
-  )
-}
-
-function PostsSkeleton() {
-  const { t } = useTranslation()
-
-  return (
-    <div role="status" aria-busy="true" className="mt-6">
-      <span className="sr-only">{t('userDetail.postsLoading')}</span>
-      <ul aria-hidden="true" className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-        {Array.from({ length: 3 }, (_, index) => (
-          <li key={index} className="card space-y-3 p-5">
-            <div className="h-2.5 w-20 animate-pulse rounded bg-surface-2" />
-            <div className="h-5 w-3/4 animate-pulse rounded bg-surface-2" />
-            <div className="h-3 w-full animate-pulse rounded bg-surface-2" />
-            <div className="h-3 w-5/6 animate-pulse rounded bg-surface-2" />
-            <div className="h-3 w-2/3 animate-pulse rounded bg-surface-2" />
-          </li>
-        ))}
-      </ul>
     </div>
   )
 }
