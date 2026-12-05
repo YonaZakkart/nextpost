@@ -58,7 +58,17 @@
   "users": {
     "eyebrow": "Directorio",
     "title": "Usuarios",
-    "description": "Las personas detrás de las publicaciones: nombres, contacto y la empresa para la que escriben."
+    "description": "Las personas detrás de las publicaciones: nombres, contacto y la empresa para la que escriben.",
+    "company": "Empresa",
+    "viewPosts": "Ver publicaciones",
+    "searchLabel": "Buscar miembros",
+    "searchPlaceholder": "Busca por nombre, correo o empresa",
+    "count_one": "{{count}} miembro",
+    "count_other": "{{count}} miembros",
+    "emptyTitle": "No se encontraron miembros",
+    "emptyBody": "Nada coincide con “{{query}}”. Prueba con otro nombre, correo o empresa.",
+    "clearSearch": "Limpiar búsqueda",
+    "loading": "Cargando miembros…"
   },
   "userDetail": {
     "eyebrow": "Perfil",
