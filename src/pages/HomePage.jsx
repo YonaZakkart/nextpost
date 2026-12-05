@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import CommunityStats from '../components/home/CommunityStats.jsx'
+import { useDocumentTitle } from '../hooks/useDocumentTitle.js'
 import { useUsers } from '../hooks/useUsers.js'
 import { usePosts } from '../hooks/usePosts.js'
 
@@ -8,6 +9,7 @@ const featureKeys = ['directory', 'stories', 'control']
 
 export default function HomePage() {
   const { t } = useTranslation()
+  useDocumentTitle(t('meta.home'))
   const users = useUsers()
   const posts = usePosts()
 

@@ -7,6 +7,7 @@ import Toast from '../components/ui/Toast.jsx'
 import PostCard from '../components/posts/PostCard.jsx'
 import PostForm from '../components/posts/PostForm.jsx'
 import PostsSkeleton from '../components/posts/PostsSkeleton.jsx'
+import { useDocumentTitle } from '../hooks/useDocumentTitle.js'
 import { usePosts } from '../hooks/usePosts.js'
 import { useUsers } from '../hooks/useUsers.js'
 import { createPost, deletePost, updatePost } from '../services/posts.js'
@@ -14,6 +15,7 @@ import { isLocalPost } from '../utils/posts.js'
 
 export default function PostsPage() {
   const { t } = useTranslation()
+  useDocumentTitle(t('meta.posts'))
   const { data: posts, status, retry, mutate } = usePosts()
   const { data: users } = useUsers()
   const [formMode, setFormMode] = useState(null)

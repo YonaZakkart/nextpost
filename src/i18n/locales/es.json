@@ -9,6 +9,14 @@
     "users": "Usuarios",
     "posts": "Publicaciones"
   },
+  "meta": {
+    "home": "NexPost — Panel editorial",
+    "users": "Usuarios · NexPost",
+    "user": "Perfil de usuario · NexPost",
+    "userName": "{{name}} · NexPost",
+    "posts": "Publicaciones · NexPost",
+    "notFound": "Página no encontrada · NexPost"
+  },
   "language": {
     "label": "Idioma"
   },

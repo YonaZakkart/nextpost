@@ -4,10 +4,12 @@ import PageHeader from '../components/ui/PageHeader.jsx'
 import ErrorState from '../components/ui/ErrorState.jsx'
 import EmptyState from '../components/ui/EmptyState.jsx'
 import UserCard from '../components/users/UserCard.jsx'
+import { useDocumentTitle } from '../hooks/useDocumentTitle.js'
 import { useUsers } from '../hooks/useUsers.js'
 
 export default function UsersPage() {
   const { t } = useTranslation()
+  useDocumentTitle(t('meta.users'))
   const { data: users, status, retry } = useUsers()
   const [query, setQuery] = useState('')
 
