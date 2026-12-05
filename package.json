@@ -1,0 +1,34 @@
+{
+  "name": "nextpost",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "NexPost — a minimalist editorial panel built with React and JSONPlaceholder.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "eslint ."
+  },
+  "dependencies": {
+    "@fontsource-variable/fraunces": "^5.3.0",
+    "@fontsource-variable/inter": "^5.3.0",
+    "axios": "1.21.1",
+    "i18next": "27.2.10",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-i18next": "^18.0.3",
+    "react-router-dom": "^7.18.7"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@tailwindcss/vite": "^4.3.5",
+    "@vitejs/plugin-react": "6.3.0",
+    "eslint": "^10.16.0",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "eslint-plugin-react-refresh": "^0.5.8",
+    "globals": "17.14.0",
+    "tailwindcss": "^4.3.5",
+    "vite": "8.4.0"
+  }
+}

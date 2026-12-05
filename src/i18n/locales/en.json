@@ -1,0 +1,75 @@
+{
+  "brand": {
+    "name": "NexPost",
+    "home": "NexPost — home"
+  },
+  "nav": {
+    "label": "Main navigation",
+    "home": "Home",
+    "users": "Users",
+    "posts": "Posts"
+  },
+  "language": {
+    "label": "Language"
+  },
+  "common": {
+    "skipToContent": "Skip to content",
+    "inProgress": "In progress",
+    "placeholderTitle": "This section is on its way",
+    "placeholderBody": "The next iteration of NexPost builds this view on top of the app shell.",
+    "loading": "Loading…",
+    "errorTitle": "Something went wrong",
+    "errorBody": "We could not load this data. Please try again.",
+    "retry": "Try again",
+    "backHome": "Back to home"
+  },
+  "home": {
+    "eyebrow": "Editorial panel · JSONPlaceholder",
+    "title": "People and their stories, in one calm place.",
+    "description": "NexPost is a minimal editorial workspace. Browse the community, read what they publish, and shape the feed with your own posts.",
+    "primaryCta": "Browse users",
+    "secondaryCta": "Explore posts",
+    "features": {
+      "directoryTitle": "A clear directory",
+      "directoryBody": "Every profile with its name, email and company — nothing else in the way.",
+      "storiesTitle": "Stories in context",
+      "storiesBody": "Open a profile and read only what that person has published.",
+      "controlTitle": "Write and edit",
+      "controlBody": "Create, update and remove posts with instant, visible feedback."
+    },
+    "preview": {
+      "label": "Community feed",
+      "author": "Leanne Graham",
+      "handle": "@leanne",
+      "title": "A quiet place to publish",
+      "body": "Short, honest writing from the people behind the profiles.",
+      "meta": "4 min read",
+      "read": "Read"
+    }
+  },
+  "users": {
+    "eyebrow": "Directory",
+    "title": "Users",
+    "description": "The people behind the posts: names, contact and the company they write for."
+  },
+  "userDetail": {
+    "eyebrow": "Profile",
+    "title": "User detail",
+    "description": "Every post published by this member of the community."
+  },
+  "posts": {
+    "eyebrow": "Feed",
+    "title": "Posts",
+    "description": "Create, edit and remove entries. Changes are kept for the session."
+  },
+  "notFound": {
+    "eyebrow": "Error 404",
+    "title": "This page does not exist",
+    "description": "The address you followed may be wrong, or the page may have moved.",
+    "cta": "Back to home"
+  },
+  "footer": {
+    "builtWith": "Built with React, React Router and Axios.",
+    "bootcamp": "Bootcamp Desarrollador Web Front-End 1"
+  }
+}
