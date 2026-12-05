@@ -102,7 +102,29 @@
     "deleteError": "We could not delete this post. Please try again.",
     "emptyTitle": "No posts available",
     "emptyBody": "There are no posts to show right now.",
-    "loading": "Loading posts…"
+    "loading": "Loading posts…",
+    "create": "New post",
+    "edit": "Edit",
+    "created": "Post created.",
+    "updated": "Post updated.",
+    "createError": "We could not create this post. Please try again.",
+    "updateError": "We could not update this post. Please try again.",
+    "form": {
+      "createTitle": "New post",
+      "editTitle": "Edit post",
+      "createDescription": "Write a title and a body. Both are required.",
+      "editDescription": "Update the title or the body. Both are required.",
+      "title": "Title",
+      "titlePlaceholder": "A clear, short title",
+      "body": "Body",
+      "bodyPlaceholder": "Write the post content…",
+      "author": "Author",
+      "titleRequired": "Title is required.",
+      "bodyRequired": "Body is required.",
+      "save": "Save post",
+      "saving": "Saving…",
+      "close": "Close form"
+    }
   },
   "notFound": {
     "eyebrow": "Error 404",
