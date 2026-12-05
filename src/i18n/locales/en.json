@@ -73,12 +73,25 @@
   "userDetail": {
     "eyebrow": "Profile",
     "title": "User detail",
-    "description": "Every post published by this member of the community."
+    "description": "Every post published by this member of the community.",
+    "back": "Back to users",
+    "posts": "Posts",
+    "email": "Email",
+    "city": "City",
+    "notFoundTitle": "User not found",
+    "notFoundBody": "This profile does not exist or may have been removed.",
+    "noPostsTitle": "No posts yet",
+    "noPostsBody": "This member has not published anything yet.",
+    "loading": "Loading profile…",
+    "postsLoading": "Loading posts…"
   },
   "posts": {
     "eyebrow": "Feed",
     "title": "Posts",
-    "description": "Create, edit and remove entries. Changes are kept for the session."
+    "description": "Create, edit and remove entries. Changes are kept for the session.",
+    "count_one": "{{count}} post",
+    "count_other": "{{count}} posts",
+    "postNumber": "Post #{{id}}"
   },
   "notFound": {
     "eyebrow": "Error 404",

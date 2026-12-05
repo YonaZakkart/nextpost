@@ -73,12 +73,25 @@
   "userDetail": {
     "eyebrow": "Perfil",
     "title": "Detalle de usuario",
-    "description": "Todas las publicaciones de este miembro de la comunidad."
+    "description": "Todas las publicaciones de este miembro de la comunidad.",
+    "back": "Volver a usuarios",
+    "posts": "Publicaciones",
+    "email": "Correo",
+    "city": "Ciudad",
+    "notFoundTitle": "Usuario no encontrado",
+    "notFoundBody": "Este perfil no existe o pudo haber sido eliminado.",
+    "noPostsTitle": "Aún no hay publicaciones",
+    "noPostsBody": "Este miembro todavía no ha publicado nada.",
+    "loading": "Cargando perfil…",
+    "postsLoading": "Cargando publicaciones…"
   },
   "posts": {
     "eyebrow": "Feed",
     "title": "Publicaciones",
-    "description": "Crea, edita y elimina entradas. Los cambios se mantienen durante la sesión."
+    "description": "Crea, edita y elimina entradas. Los cambios se mantienen durante la sesión.",
+    "count_one": "{{count}} publicación",
+    "count_other": "{{count}} publicaciones",
+    "postNumber": "Publicación #{{id}}"
   },
   "notFound": {
     "eyebrow": "Error 404",
