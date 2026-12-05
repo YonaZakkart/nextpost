@@ -66,4 +66,12 @@
   .btn-danger {
     @apply bg-danger text-ink hover:bg-danger/90;
   }
+
+  .field {
+    @apply w-full rounded-xl border border-line bg-surface-2 px-3.5 py-2.5 text-sm text-fg placeholder:text-muted/60 focus:border-accent/60;
+  }
+
+  .field-invalid {
+    @apply border-danger/60 focus:border-danger;
+  }
 }

@@ -102,7 +102,29 @@
     "deleteError": "No pudimos eliminar esta publicación. Inténtalo de nuevo.",
     "emptyTitle": "No hay publicaciones",
     "emptyBody": "No hay publicaciones para mostrar en este momento.",
-    "loading": "Cargando publicaciones…"
+    "loading": "Cargando publicaciones…",
+    "create": "Nueva publicación",
+    "edit": "Editar",
+    "created": "Publicación creada.",
+    "updated": "Publicación actualizada.",
+    "createError": "No pudimos crear esta publicación. Inténtalo de nuevo.",
+    "updateError": "No pudimos actualizar esta publicación. Inténtalo de nuevo.",
+    "form": {
+      "createTitle": "Nueva publicación",
+      "editTitle": "Editar publicación",
+      "createDescription": "Escribe un título y un cuerpo. Ambos son obligatorios.",
+      "editDescription": "Actualiza el título o el cuerpo. Ambos son obligatorios.",
+      "title": "Título",
+      "titlePlaceholder": "Un título claro y breve",
+      "body": "Cuerpo",
+      "bodyPlaceholder": "Escribe el contenido de la publicación…",
+      "author": "Autor",
+      "titleRequired": "El título es obligatorio.",
+      "bodyRequired": "El cuerpo es obligatorio.",
+      "save": "Guardar publicación",
+      "saving": "Guardando…",
+      "close": "Cerrar formulario"
+    }
   },
   "notFound": {
     "eyebrow": "Error 404",
