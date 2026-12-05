@@ -37,6 +37,16 @@ export function useRequest(fetcher, requestKey) {
     setAttempt((value) => value + 1)
   }, [])
 
+  const mutate = useCallback((updater) => {
+    setState((current) => {
+      if (current.status !== 'success') return current
+      return {
+        ...current,
+        data: typeof updater === 'function' ? updater(current.data) : updater,
+      }
+    })
+  }, [])
+
   const isCurrent = state.requestKey === currentKey
   const status = isCurrent ? state.status : 'loading'
 
@@ -48,5 +58,6 @@ export function useRequest(fetcher, requestKey) {
     isError: status === 'error',
     isSuccess: status === 'success',
     retry,
+    mutate,
   }
 }

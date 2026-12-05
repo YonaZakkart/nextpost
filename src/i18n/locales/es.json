@@ -21,7 +21,9 @@
     "errorTitle": "Algo salió mal",
     "errorBody": "No pudimos cargar estos datos. Inténtalo de nuevo.",
     "retry": "Reintentar",
-    "backHome": "Volver al inicio"
+    "backHome": "Volver al inicio",
+    "cancel": "Cancelar",
+    "dismiss": "Cerrar notificación"
   },
   "home": {
     "eyebrow": "Panel editorial · JSONPlaceholder",
@@ -91,7 +93,16 @@
     "description": "Crea, edita y elimina entradas. Los cambios se mantienen durante la sesión.",
     "count_one": "{{count}} publicación",
     "count_other": "{{count}} publicaciones",
-    "postNumber": "Publicación #{{id}}"
+    "postNumber": "Publicación #{{id}}",
+    "delete": "Eliminar",
+    "confirmDelete": "¿Eliminar esta publicación?",
+    "confirm": "Eliminar",
+    "deleting": "Eliminando…",
+    "deleted": "Publicación eliminada.",
+    "deleteError": "No pudimos eliminar esta publicación. Inténtalo de nuevo.",
+    "emptyTitle": "No hay publicaciones",
+    "emptyBody": "No hay publicaciones para mostrar en este momento.",
+    "loading": "Cargando publicaciones…"
   },
   "notFound": {
     "eyebrow": "Error 404",
