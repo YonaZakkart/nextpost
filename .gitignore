@@ -1,1 +1,24 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+dist-ssr/
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Local tooling
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# Logs and OS files
+logs/
+*.log
+.DS_Store
+
+# Internal notes (never published)
 .private/
