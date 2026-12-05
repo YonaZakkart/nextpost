@@ -1,10 +1,20 @@
 import { Link } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
+import CommunityStats from '../components/home/CommunityStats.jsx'
+import { useUsers } from '../hooks/useUsers.js'
+import { usePosts } from '../hooks/usePosts.js'
 
 const featureKeys = ['directory', 'stories', 'control']
 
 export default function HomePage() {
   const { t } = useTranslation()
+  const users = useUsers()
+  const posts = usePosts()
+
+  const retryAll = () => {
+    users.retry()
+    posts.retry()
+  }
 
   return (
     <div className="shell py-14 sm:py-20">
@@ -42,6 +52,8 @@ export default function HomePage() {
         </div>
         <PostPreview />
       </section>
+
+      <CommunityStats users={users} posts={posts} onRetry={retryAll} />
     </div>
   )
 }

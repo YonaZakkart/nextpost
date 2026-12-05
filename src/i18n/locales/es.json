@@ -29,6 +29,14 @@
     "description": "NexPost es un espacio editorial minimalista. Explora la comunidad, lee lo que publican y da forma al feed con tus propias publicaciones.",
     "primaryCta": "Ver usuarios",
     "secondaryCta": "Explorar publicaciones",
+    "stats": {
+      "label": "La comunidad en cifras",
+      "live": "En vivo desde JSONPlaceholder",
+      "offline": "Datos no disponibles",
+      "members": "Miembros",
+      "stories": "Historias",
+      "companies": "Empresas"
+    },
     "features": {
       "directoryTitle": "Un directorio claro",
       "directoryBody": "Cada perfil con su nombre, correo y empresa — sin nada más en medio.",
